@@ -1,0 +1,34 @@
+.boxt1 {
+    text-align: center;
+}
+
+.boxt2 {
+    display: block;        /* เปลี่ยนรูปให้เป็นบล็อก */
+    margin-left: auto;     /* ดันขอบซ้าย */
+    margin-right: auto;    /* ดันขอบขวา */
+    width: 200px;          /* กำหนดขนาดความกว้างของรูป */
+    border-radius: 20px;   /* ทำขอบมนให้สวยงาม */
+
+}
+
+body {
+    /* 1. ใส่ลิงก์รูปภาพที่นี่ */
+    background-image:linear-gradient(rgba(158, 158, 158, 0.6), rgba(104, 103, 103, 0.6)), url(img2.jpg);
+
+    /* 2. ตั้งค่าให้รูปอยู่กับที่ (ไม่เลื่อนตามหน้าจอ) */
+    background-attachment: fixed;
+
+    /* 3. ตั้งค่าให้รูปขยายเต็มหน้าจอพอดี (ไม่แตกและไม่เบี้ยว) */
+    background-size: cover;
+
+    /* 4. จัดรูปให้อยู่กึ่งกลางเสมอ */
+    background-position: center;
+
+    /* 5. ป้องกันรูปขึ้นซ้ำกรณีรูปเล็กกว่าหน้าจอ */
+    background-repeat: no-repeat;
+    
+    font-family: 'Prompt', sans-serif;
+
+    color: #ffffff;
+
+}
